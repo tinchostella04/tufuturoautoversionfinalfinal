@@ -1,0 +1,110 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║     🚗 TU FUTURO AUTO - PROYECTO LISTO PARA GITHUB          ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ Código limpio y optimizado
+✅ Archivos innecesarios eliminados
+✅ Listo para Git y Vercel
+
+
+═══════════════════════════════════════════════════════════════
+  📁 ARCHIVOS DEL PROYECTO
+═══════════════════════════════════════════════════════════════
+
+Documentación:
+  📄 README.md          → Descripción del proyecto
+  📄 DEPLOY.md          → Guía de deploy a Vercel
+  📄 GIT_SETUP.md       → Comandos para GitHub y Vercel
+
+Configuración:
+  ⚙️  package.json      → Dependencias
+  ⚙️  vercel.json       → Config de Vercel
+  ⚙️  .gitignore        → Archivos a ignorar
+  ⚙️  .env.example      → Variables de entorno
+
+Código:
+  📂 src/               → Todo el código React
+  📂 supabase/          → Backend (Edge Functions)
+
+
+═══════════════════════════════════════════════════════════════
+  🚀 PRÓXIMOS PASOS
+═══════════════════════════════════════════════════════════════
+
+1️⃣  Subir a GitHub
+    └─► Lee: GIT_SETUP.md
+    └─► Comandos listos para copiar/pegar
+
+2️⃣  Deploy a Vercel
+    └─► Lee: DEPLOY.md
+    └─► Conecta GitHub con Vercel
+
+3️⃣  Configurar Supabase
+    └─► Crear tabla y bucket
+    └─► Deploy Edge Functions
+
+
+═══════════════════════════════════════════════════════════════
+  ⚡ COMANDOS RÁPIDOS
+═══════════════════════════════════════════════════════════════
+
+# Iniciar Git
+git init
+git add .
+git commit -m "Initial commit"
+
+# Conectar con GitHub (reemplazar tu-usuario)
+git remote add origin https://github.com/tu-usuario/tu-futuro-auto.git
+git push -u origin main
+
+# Deploy a Vercel
+npm i -g vercel
+vercel --prod
+
+
+═══════════════════════════════════════════════════════════════
+  📋 CHECKLIST
+═══════════════════════════════════════════════════════════════
+
+□ Proyecto descargado de Figma Make
+□ Git inicializado
+□ Repositorio creado en GitHub
+□ Código pusheado a GitHub
+□ Supabase configurado (tabla + bucket)
+□ Proyecto importado en Vercel
+□ Variables de entorno agregadas
+□ Edge Functions deployadas
+□ Sitio funcionando
+
+
+═══════════════════════════════════════════════════════════════
+  💡 INFORMACIÓN ÚTIL
+═══════════════════════════════════════════════════════════════
+
+Stack Tecnológico:
+  • React 18 + TypeScript
+  • Vite
+  • Tailwind CSS v4
+  • Supabase (Backend)
+  • React Router v7
+
+URLs del Sitio:
+  • Homepage:  /
+  • Catálogo:  /vehiculos
+  • Publicar:  /publicar
+  • Admin:     /admin
+  • Crear:     /admin/crear-vehiculo
+
+Costos:
+  • GitHub:  Gratis
+  • Vercel:  Gratis (plan Free)
+  • Supabase: Gratis (hasta 500 MB)
+
+
+═══════════════════════════════════════════════════════════════
+
+           Lee GIT_SETUP.md para empezar →
+
+═══════════════════════════════════════════════════════════════
